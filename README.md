@@ -2,10 +2,6 @@
 
 A tiny desk robot face with a wireless touchscreen remote. An ESP32 shows animated eyes on a small OLED, and a "Cheap Yellow Display" (CYD) controls it over ESP-NOW. No Wi-Fi router needed.
 
-![Approximate preview of the seven faces](docs/faces.png)
-
-*Computer-drawn preview of the faces, not a photo.*
-
 ## Features
 
 - Seven faces: Default, Happy, Angry, Sad, Surprised, Sleepy and Love
